@@ -1,0 +1,305 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11680",
+        "SIG_KOR_NM": "강남구",
+        "SIG_ENG_NM": "Gangnam-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[127.0495, 37.4959], [127.1258, 37.4959], [127.1258, 37.5665], [127.0495, 37.5665], [127.0495, 37.4959]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11740",
+        "SIG_KOR_NM": "강동구",
+        "SIG_ENG_NM": "Gangdong-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[127.1258, 37.5299], [127.1697, 37.5299], [127.1697, 37.5665], [127.1258, 37.5665], [127.1258, 37.5299]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11305",
+        "SIG_KOR_NM": "강북구",
+        "SIG_ENG_NM": "Gangbuk-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[127.0136, 37.6394], [127.0495, 37.6394], [127.0495, 37.6760], [127.0136, 37.6760], [127.0136, 37.6394]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11500",
+        "SIG_KOR_NM": "강서구",
+        "SIG_ENG_NM": "Gangseo-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[126.8221, 37.5394], [126.9139, 37.5394], [126.9139, 37.5760], [126.8221, 37.5760], [126.8221, 37.5394]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11620",
+        "SIG_KOR_NM": "관악구",
+        "SIG_ENG_NM": "Gwanak-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[126.9139, 37.4593], [126.9858, 37.4593], [126.9858, 37.4959], [126.9139, 37.4959], [126.9139, 37.4593]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11215",
+        "SIG_KOR_NM": "광진구",
+        "SIG_ENG_NM": "Gwangjin-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[127.0495, 37.5299], [127.0854, 37.5299], [127.0854, 37.5665], [127.0495, 37.5665], [127.0495, 37.5299]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11530",
+        "SIG_KOR_NM": "구로구",
+        "SIG_ENG_NM": "Guro-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[126.8580, 37.4593], [126.9139, 37.4593], [126.9139, 37.4959], [126.8580, 37.4959], [126.8580, 37.4593]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11545",
+        "SIG_KOR_NM": "금천구",
+        "SIG_ENG_NM": "Geumcheon-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[126.8939, 37.4227], [126.9298, 37.4227], [126.9298, 37.4593], [126.8939, 37.4593], [126.8939, 37.4227]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11350",
+        "SIG_KOR_NM": "노원구",
+        "SIG_ENG_NM": "Nowon-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[127.0495, 37.6394], [127.0854, 37.6394], [127.0854, 37.6760], [127.0495, 37.6760], [127.0495, 37.6394]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11320",
+        "SIG_KOR_NM": "도봉구",
+        "SIG_ENG_NM": "Dobong-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[127.0136, 37.6760], [127.0495, 37.6760], [127.0495, 37.7126], [127.0136, 37.7126], [127.0136, 37.6760]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11230",
+        "SIG_KOR_NM": "동대문구",
+        "SIG_ENG_NM": "Dongdaemun-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[127.0136, 37.5665], [127.0495, 37.5665], [127.0495, 37.6031], [127.0136, 37.6031], [127.0136, 37.5665]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11590",
+        "SIG_KOR_NM": "동작구",
+        "SIG_ENG_NM": "Dongjak-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[126.9498, 37.4959], [126.9858, 37.4959], [126.9858, 37.5325], [126.9498, 37.5325], [126.9498, 37.4959]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11440",
+        "SIG_KOR_NM": "마포구",
+        "SIG_ENG_NM": "Mapo-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[126.9139, 37.5394], [126.9498, 37.5394], [126.9498, 37.5760], [126.9139, 37.5760], [126.9139, 37.5394]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11410",
+        "SIG_KOR_NM": "서대문구",
+        "SIG_ENG_NM": "Seodaemun-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[126.9139, 37.5665], [126.9498, 37.5665], [126.9498, 37.6031], [126.9139, 37.6031], [126.9139, 37.5665]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11650",
+        "SIG_KOR_NM": "서초구",
+        "SIG_ENG_NM": "Seocho-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[127.0136, 37.4593], [127.0495, 37.4593], [127.0495, 37.4959], [127.0136, 37.4959], [127.0136, 37.4593]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11200",
+        "SIG_KOR_NM": "성동구",
+        "SIG_ENG_NM": "Seongdong-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[127.0136, 37.5299], [127.0495, 37.5299], [127.0495, 37.5665], [127.0136, 37.5665], [127.0136, 37.5299]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11290",
+        "SIG_KOR_NM": "성북구",
+        "SIG_ENG_NM": "Seongbuk-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[126.9858, 37.6031], [127.0216, 37.6031], [127.0216, 37.6394], [126.9858, 37.6394], [126.9858, 37.6031]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11710",
+        "SIG_KOR_NM": "송파구",
+        "SIG_ENG_NM": "Songpa-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[127.0854, 37.4959], [127.1258, 37.4959], [127.1258, 37.5325], [127.0854, 37.5325], [127.0854, 37.4959]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11470",
+        "SIG_KOR_NM": "양천구",
+        "SIG_ENG_NM": "Yangcheon-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[126.8580, 37.5028], [126.8939, 37.5028], [126.8939, 37.5394], [126.8580, 37.5394], [126.8580, 37.5028]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11560",
+        "SIG_KOR_NM": "영등포구",
+        "SIG_ENG_NM": "Yeongdeungpo-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[126.8939, 37.4959], [126.9298, 37.4959], [126.9298, 37.5325], [126.8939, 37.5325], [126.8939, 37.4959]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11170",
+        "SIG_KOR_NM": "용산구",
+        "SIG_ENG_NM": "Yongsan-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[126.9498, 37.5299], [126.9858, 37.5299], [126.9858, 37.5665], [126.9498, 37.5665], [126.9498, 37.5299]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11380",
+        "SIG_KOR_NM": "은평구",
+        "SIG_ENG_NM": "Eunpyeong-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[126.8939, 37.5760], [126.9298, 37.5760], [126.9298, 37.6126], [126.8939, 37.6126], [126.8939, 37.5760]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11110",
+        "SIG_KOR_NM": "종로구",
+        "SIG_ENG_NM": "Jongno-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[126.9498, 37.5665], [126.9858, 37.5665], [126.9858, 37.6031], [126.9498, 37.6031], [126.9498, 37.5665]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11140",
+        "SIG_KOR_NM": "중구",
+        "SIG_ENG_NM": "Jung-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[126.9858, 37.5299], [127.0216, 37.5299], [127.0216, 37.5665], [126.9858, 37.5665], [126.9858, 37.5299]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "SIG_CD": "11260",
+        "SIG_KOR_NM": "중랑구",
+        "SIG_ENG_NM": "Jungnang-gu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[127.0495, 37.6031], [127.0854, 37.6031], [127.0854, 37.6394], [127.0495, 37.6394], [127.0495, 37.6031]]]
+      }
+    }
+  ]
+}
